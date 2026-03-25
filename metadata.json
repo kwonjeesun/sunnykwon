@@ -1,0 +1,5 @@
+{
+  "name": "NaraMarket API Explorer",
+  "description": "A tool to explore and extract data from the Korea On-line E-Procurement System (Nara Market) Public Data API. Features parameter configuration, result visualization, and data export.",
+  "requestFramePermissions": []
+}
